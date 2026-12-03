@@ -75,6 +75,7 @@
 - [Ito AI](https://github.com/heyito/ito) - AI voice dictation for Mac. (FOSS)
 - [OpenSuperWhisper](https://github.com/Starmel/OpenSuperWhisper) - Dictation app for macOS. (FOSS)
 - [Screenpipe](https://screenpipe.com) - Local screen and audio recording with Whisper transcription. (Source-available)
+- [ASR Transcriber](https://github.com/Yang-YTY123/asr-transcriber) - Windows desktop app that transcribes audio and video files offline into text and SRT, using Qwen3-ASR or faster-whisper.
 
 ## Web apps
 
